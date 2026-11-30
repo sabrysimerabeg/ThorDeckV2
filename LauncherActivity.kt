@@ -135,7 +135,7 @@ class LauncherActivity : AppCompatActivity() {
         console.visibility = View.GONE
         root = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
-            addView(top, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f))
+            addView(this@LauncherActivity.top, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f))
             addView(console, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f))
         }
         return root
